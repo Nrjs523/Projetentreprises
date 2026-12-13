@@ -1,0 +1,19 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+
+# Environnement Python
+backend/venv/
+
+# Variables secrètes
+backend/.env
+
+# React / Node
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/

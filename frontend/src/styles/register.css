@@ -1,0 +1,111 @@
+/* ---------- Inscription professionnelle ---------- */
+.register-page { flex-direction: column; justify-content: flex-start; }
+
+.back-btn { align-self: flex-start; width: auto; margin: 0 auto 16px; max-width: 760px; }
+
+.register-container {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 36px 36px 28px;
+  text-align: left;
+  background: #fff;
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-xl);
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+}
+
+.register-header { text-align: center; margin-bottom: 28px; }
+.register-icon {
+  width: 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 14px;
+  font-size: 26px;
+  color: #fff;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, var(--indigo-600), var(--indigo-800));
+  box-shadow: var(--shadow-indigo);
+}
+.register-header h1 { font-size: 26px; font-weight: 800; }
+.register-header h2 { font-size: 22px; font-weight: 800; }
+.register-header p { margin-top: 6px; font-size: 14px; color: var(--slate-500); }
+
+.professional-register-form { display: grid; gap: 22px; }
+
+.register-form-section {
+  display: grid;
+  gap: 14px;
+  padding: 20px;
+  background: var(--slate-50);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-lg);
+}
+.register-form-section h2,
+.register-form-section h3 {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--indigo-700);
+}
+
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+
+.document-description { font-size: 13px; color: var(--slate-500); }
+.register-file-wrapper {
+  display: grid;
+  gap: 10px;
+  padding: 16px;
+  background: #fff;
+  border: 2px dashed var(--indigo-100);
+  border-radius: var(--radius);
+}
+.register-file-wrapper input[type="file"] { font-size: 13px; color: var(--slate-600); }
+.register-file-wrapper input[type="file"]::file-selector-button {
+  margin-right: 12px;
+  padding: 8px 14px;
+  font-weight: 600;
+  color: var(--indigo-700);
+  background: var(--indigo-50);
+  border: 1px solid var(--indigo-100);
+  border-radius: 10px;
+  cursor: pointer;
+}
+.selected-file {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--emerald-700);
+  background: var(--emerald-50);
+  border: 1px solid var(--emerald-100);
+  border-radius: 10px;
+}
+.file-size { font-weight: 500; color: var(--slate-500); }
+
+.form-message { margin: 0; }
+.submit-btn { width: 100%; padding: 13px; font-size: 15px; }
+.register-security-note { text-align: center; font-size: 12px; color: var(--slate-500); }
+
+.register-footer {
+  margin-top: 22px;
+  padding-top: 18px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--slate-500);
+  border-top: 1px solid var(--slate-100);
+}
+.register-footer button { margin-left: 6px; background: none; border: 0; font-weight: 700; color: var(--indigo-600); cursor: pointer; }
+
+@media (max-width: 600px) {
+  .register-container { padding: 24px 18px; }
+  .form-row { grid-template-columns: 1fr; }
+}
+
+.field-hint { font-size: 12px; color: var(--slate-500); text-align: right; }
+.form-field textarea.form-field-input { resize: vertical; min-height: 96px; }

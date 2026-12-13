@@ -1,0 +1,166 @@
+/* ---------- Services publics (accueil) ---------- */
+.public-services-section { width: calc(100% - 48px); max-width: 1200px; margin: 56px auto 0; }
+.public-services-container { text-align: left; }
+.public-services-heading { margin-bottom: 22px; }
+.public-services-label {
+  display: inline-block;
+  padding: 4px 12px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--indigo-700);
+  background: var(--indigo-50);
+  border: 1px solid var(--indigo-100);
+  border-radius: 999px;
+}
+.public-services-heading h2 { margin-top: 10px; font-size: 26px; font-weight: 800; }
+.public-services-heading p { margin-top: 6px; max-width: 620px; font-size: 15px; color: var(--slate-500); }
+
+.public-services-message,
+.public-services-error {
+  padding: 28px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--slate-500);
+  background: #fff;
+  border: 1px dashed var(--slate-300);
+  border-radius: var(--radius-lg);
+}
+.public-services-error { color: var(--rose-700); background: var(--rose-50); border-color: var(--rose-100); border-style: solid; }
+
+.public-services-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+.public-service-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.public-service-card:hover { border-color: var(--indigo-500); box-shadow: var(--shadow-md); }
+.public-service-icon {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  font-size: 16px;
+  color: var(--indigo-600);
+  background: var(--indigo-50);
+  border-radius: var(--radius);
+}
+.public-service-card h3 { font-size: 16px; font-weight: 700; }
+.public-service-description { flex: 1; font-size: 14px; color: var(--slate-600); }
+.public-service-company {
+  display: flex;
+  flex-direction: column;
+  padding-top: 10px;
+  font-size: 12px;
+  color: var(--slate-500);
+  border-top: 1px solid var(--slate-100);
+}
+.public-service-company span { font-size: 10px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--slate-400); }
+.public-service-company strong { margin-top: 2px; font-size: 14px; color: var(--slate-900); }
+.public-service-details { display: flex; align-items: center; justify-content: space-between; padding: 10px 12px; background: var(--slate-50); border-radius: 10px; }
+.public-service-price { font-size: 15px; font-weight: 800; color: var(--indigo-700); }
+.public-service-duration { font-size: 12px; font-weight: 600; color: var(--slate-500); }
+
+/* ==========================================================
+   Cartes des professionnels (accueil)
+   ========================================================== */
+.company-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 22px;
+  width: 100%;
+  font: inherit;
+  text-align: left;
+  color: inherit;
+  background: #fff;
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s;
+}
+.company-card:hover {
+  border-color: var(--indigo-500);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.company-card-top { display: flex; align-items: center; gap: 14px; width: 100%; }
+.company-card-title { min-width: 0; }
+.company-card-title h3 { font-size: 17px; font-weight: 700; overflow-wrap: anywhere; }
+.company-card-city { font-size: 12px; color: var(--slate-500); }
+
+.company-avatar {
+  flex: none;
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  font-size: 20px;
+  font-weight: 800;
+  color: #fff;
+  border-radius: var(--radius);
+  background: linear-gradient(135deg, var(--indigo-600), var(--indigo-800));
+  box-shadow: var(--shadow-indigo);
+}
+.company-avatar-lg { width: 72px; height: 72px; font-size: 30px; border-radius: var(--radius-lg); }
+
+.company-sector {
+  display: inline-block;
+  padding: 3px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--indigo-700);
+  background: var(--indigo-50);
+  border: 1px solid var(--indigo-100);
+  border-radius: 999px;
+}
+
+.company-description {
+  flex: 1;
+  font-size: 14px;
+  color: var(--slate-600);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.company-card-link { margin-top: 4px; font-size: 13px; font-weight: 700; color: var(--indigo-600); }
+.company-card:hover .company-card-link { color: var(--indigo-800); }
+
+/* ==========================================================
+   Page d'un professionnel
+   ========================================================== */
+.company-page { flex: 1; width: calc(100% - 48px); max-width: 1200px; margin: 28px auto 0; text-align: left; }
+.company-back-btn { margin-bottom: 18px; }
+
+.company-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  padding: 28px;
+  background: #fff;
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-sm);
+}
+.company-header-info h1 { font-size: 28px; font-weight: 800; }
+.company-header-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 10px 0; }
+.company-header-info p { max-width: 720px; font-size: 15px; color: var(--slate-600); }
+
+.company-services { width: 100%; margin-top: 32px; }
+.company-services .public-services-heading h2 { font-size: 22px; }
+
+@media (max-width: 600px) {
+  .company-header { flex-direction: column; padding: 20px; }
+}
